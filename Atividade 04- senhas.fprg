@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="impar ou par"/>
+        <attribute name="authors" value="I1HSA"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-04-27 08:50:04 "/>
+        <attribute name="created" value="STFIU0E7RUNGUDUxMk4xMjYyODM4OzIwMjYtMDQtMTM7IjA4OjIzOjQxICI7MjQxNQ=="/>
+        <attribute name="edited" value="STFIU0E7RUNGUDUxMk4xMjYyODM4OzIwMjYtMDQtMjc7IjA4OjUwOjA0ICI7NDsyNTMw"/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <declare name="senha, senha2" type="Real" array="False" size=""/>
+            <output expression="&quot;Digite uma senha.&quot;" newline="True"/>
+            <input variable="senha"/>
+            <output expression="&quot;Digite a senha novamente.&quot;" newline="True"/>
+            <input variable="senha2"/>
+            <if expression="senha2 = senha">
+                <then>
+                    <output expression="&quot;Acesso permitido.&quot;" newline="True"/>
+                </then>
+                <else>
+                    <output expression="&quot;Acesso negado, senha incorreta.&quot;" newline="True"/>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>

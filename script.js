@@ -1,21 +1,24 @@
-let altura
-  altura=Number(prompt("Digite sua altura"));
+let senha1; 
+ senha1= Number(prompt("Digite uma senha "));
+
+ let senha2;
+   senha2=Number(prompt("Digite a senha novamente "));
   
-  if(isNaN(altura)) {
+  if(isNaN(senha2)) {
     alert("Você não digitou um numero, digite novamente um número válido.")
 
   } else{
     
-    if(altura>=1.40){
+    if(senha2 == senha1){
      
     
 
-     alert(`"Sua altura é maior que 1.40, pode entrar no brinquedo."`)
+     alert(`"Acesso permitido"`)
      
     }
     else{
-       altura <= 1.40 
-       alert (`"Sua altura é menor que 1.40, não pode entrar no brinquedo."`)
+       
+       alert (`"Acesso negado, senha incorreta."`)
   
     }
 
