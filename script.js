@@ -2,7 +2,7 @@ let altura
   altura=Number(prompt("Digite sua altura"));
   
   if(isNaN(altura)) {
-    alert("Você não digitou um numero, digite novamente.")
+    alert("Você não digitou um numero, digite novamente um número válido.")
 
   } else{
     
