@@ -1,18 +1,32 @@
-let numero;
-numero = Number(prompt("Digite um número inteiro"));
+let valor
+let cashBack 
+let desconto 
+  valor=Number(prompt("Digite o valor de sua compra"));
+  
+  if(isNaN(valor)) {
+    alert("Você não digitou um numero")
 
-if(isNaN(numero )) {
+  } else{
+    
+    if(valor>=150){
+     desconto=valor * 0.02
 
-    alert("Você não digitou um número");
+     let novoValor 
+     novoValor = valor - desconto 
 
-}
+     alert(`O valor do desconto é ${desconto.toFixed(2)}% e o seu novo valor é ${novoValor}`)
+     
+    }
+    else{
+       cashBack = valor *0.02
+       alert (`O valor total é ${valor} e o seu cashback é ${cashBack.toFixed(2)}`)
+  
+    }
 
-else {
-    if (numero %2 ==0) {
-      alert("É um número par");
-}
- else {
-    alert("É um número impar");
- }
-}
+  }
+  
+
+    
+   
+
 
