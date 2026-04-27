@@ -1,25 +1,21 @@
-let valor
-let cashBack 
-let desconto 
- valor=Number(prompt("Digite o valor de sua compra"));
+let altura
+  altura=Number(prompt("Digite sua altura"));
   
-  if(isNaN(valor)) {
+  if(isNaN(altura)) {
     alert("Você não digitou um numero, digite novamente.")
 
   } else{
     
-    if(valor>=150){
-     desconto=valor * 0.02
+    if(altura>=1.40){
+     
+    
 
-     let novoValor 
-     novoValor = valor - desconto 
-
-     alert(`O valor do desconto é ${desconto.toFixed(2)}% e o seu novo valor é ${novoValor}`)
+     alert(`"Sua altura é maior que 1.40, pode entrar no brinquedo."`)
      
     }
     else{
-       cashBack = valor *0.02
-       alert (`O valor total é ${valor} e o seu cashback é ${cashBack.toFixed(2)}`)
+       altura <= 1.40 
+       alert (`"Sua altura é menor que 1.40, não pode entrar no brinquedo."`)
   
     }
 
