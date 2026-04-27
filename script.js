@@ -1,10 +1,10 @@
 let valor
 let cashBack 
 let desconto 
-  valor=Number(prompt("Digite o valor de sua compra"));
+ valor=Number(prompt("Digite o valor de sua compra"));
   
   if(isNaN(valor)) {
-    alert("Você não digitou um numero")
+    alert("Você não digitou um numero, digite novamente.")
 
   } else{
     
